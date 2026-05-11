@@ -1,0 +1,5 @@
+CREATE TABLE appcha.E_CHA_PMBS_HIS_BAL_QRY (
+account_no STRING COMMENT '账号',
+customer_id STRING COMMENT '客户号',
+balance DECIMAL(18,2) COMMENT '当前余额'
+) PARTITIONED BY (dt STRING);
